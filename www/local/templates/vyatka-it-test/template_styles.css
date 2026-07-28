@@ -1,0 +1,21 @@
+.text-lead {
+    margin: 0 0 24px;
+    color: var(--color-text);
+    font-size: 20px;
+    line-height: 1.45;
+}
+
+.info-callout {
+    margin: 32px 0;
+    border-left: 4px solid var(--color-accent);
+    padding: 20px 24px;
+    background: var(--color-surface-muted);
+}
+
+.feature-card,
+.aside-note {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 24px;
+    background: var(--color-surface);
+}
